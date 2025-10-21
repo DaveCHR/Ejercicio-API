@@ -1,0 +1,13 @@
+configuró el archivo
+users.feature en el cual se colocó los  4 casos solicitados
+en el archivo petStore, json se colocó la estructura jason
+
+
+Se realizó la automatización para agregar mascotas.
+utilizacdo el plug in de karate v2.2.0
+cucumber for java v252.23
+gradle 7.6.1
+java 17.0.16
+
+Reportes de karate
+el reporte se obtiene en la ruta **target/karate-reports/karate_summary.html**
